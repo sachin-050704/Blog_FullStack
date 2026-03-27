@@ -1,0 +1,13 @@
+
+blog_app/node_modules/
+blog_app/build/
+
+blog_db/__pycache__/
+blog_db/db.sqlite3
+
+
+.env
+venv/
+
+.DS_Store
+*.pyc

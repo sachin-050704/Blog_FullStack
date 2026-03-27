@@ -1,0 +1,21 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.homeBox{
+    width: 300px;
+    height: 100%;
+    border: 1px solid black;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.homeBox img{
+    width: 100%;
+}
+
+.homeText{
+    padding: 15px;
+}
